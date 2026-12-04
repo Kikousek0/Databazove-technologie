@@ -1,0 +1,3 @@
+na prvom grafe vidíme pocet hodnoteni pre jednotlive roky
+na druhom grafe vidíme jednotlive knihy zoradene podla poctu hodnoteni aj s priemernym hodnotenim
+na tretom grafe vidíme pocet hodnoteni podla dosiahnutého vzdelania zoradene podla priemerného hodnotenia cize vidíme ze najlepsie hodnotia ludia so zš a najhoršie sš
