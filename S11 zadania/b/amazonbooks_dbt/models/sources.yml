@@ -1,0 +1,47 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: amazonbooks_dbt
+    schema: bronze
+    tables:
+      - name: books
+        description: "Surové údaje o knihách"
+        columns:
+          - name: isbn
+            data_tests:
+              - not_null
+              - unique
+      - name: users
+        description: "Surové údaje o používateľoch"
+        columns:
+          - name: user_id
+            data_tests:
+              - not_null
+              - unique
+      - name: occupations
+        description: "Číselník povolaní"
+        columns:
+          - name: occupation_id
+            data_tests:
+              - not_null
+              - unique
+      - name: education_levels
+        description: "Číselník úrovní vzdelania"
+        columns:
+          - name: education_id
+            data_tests:
+              - not_null
+              - unique
+      - name: ratings
+        description: "Surové hodnotenia kníh používateľmi"
+        columns:
+          - name: isbn
+            data_tests:
+              - not_null
+          - name: user_id
+            data_tests:
+              - not_null
+          - name: rating
+            data_tests:
+              - not_null

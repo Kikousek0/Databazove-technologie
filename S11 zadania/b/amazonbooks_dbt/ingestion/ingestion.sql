@@ -40,7 +40,6 @@ CREATE TABLE bronze.ratings (
     datetime TEXT
 );
 
--- Všetky COPY na konci
 COPY bronze.books (isbn, title, author, year, publisher)
 FROM 'C:/amazonbooks/books.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',');
